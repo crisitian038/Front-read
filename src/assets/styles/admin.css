@@ -1,0 +1,22 @@
+.admin-section {
+  padding: 20px;
+}
+
+.admin-filters {
+  margin-bottom: 15px;
+}
+
+.admin-filters button {
+  margin-right: 10px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
